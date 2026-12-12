@@ -1,2 +1,2 @@
-# P-gina-Web
+# Pagina-Web
 Aprende a jugar y crecer
